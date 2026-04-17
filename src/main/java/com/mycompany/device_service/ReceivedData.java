@@ -11,7 +11,6 @@ import lombok.Data;
 @Data
 @Entity
 public class ReceivedData {
-    @NotBlank(message = "id cannot be blank")
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
